@@ -1,0 +1,12 @@
+<svg width="214" height="46" viewBox="0 0 214 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; }
+    .hdl { font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace; font-size: 9.6px; }
+  </style>
+  <rect x="0.5" y="0.5" width="213" height="45" rx="9" fill="#f6f8fa" stroke="#d0d7de" />
+  <rect x="9" y="9" width="28" height="28" rx="6.5" fill="#eaeef2" />
+  <g transform="translate(14.5, 14.5) scale(0.71)" fill="none" stroke="#1f2328" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 11.8c0-4.4-3.1-7.8-7.5-7.8S4.5 7.4 4.5 12s3.2 8 7.6 8c2.4 0 4.4-.8 5.7-2.2" /><path d="M15.4 11.8c0-2.3-1.4-3.7-3.4-3.7-2.1 0-3.6 1.5-3.6 3.8 0 2.2 1.4 3.7 3.4 3.7 2.1 0 3.6-1.4 3.6-3.8v1.1c0 1.6.9 2.6 2.1 2.6 1.2 0 2-1 2-3.7" /></g>
+  <text x="46" y="20.5" class="lbl" fill="#1f2328">Threads</text>
+  <text x="46" y="34.5" class="hdl" fill="#656d76">@raymondtompeterwerang</text>
+  <path d="M196 19L202 13M197.5 13H202V17.5" stroke="#8c959f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

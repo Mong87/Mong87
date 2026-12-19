@@ -1,0 +1,40 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    # Auto-update every 1 hour (free on public repositories)
+    - cron: "0 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "config.json"
+      - "scripts/generate.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate telemetry and social SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
+        run: python3 scripts/generate.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "Mong87"
+          git config user.email "217960180+Mong87@users.noreply.github.com"
+          git add assets/dark_mode.svg assets/light_mode.svg assets/social-*.svg
+          git diff --staged --quiet || (git commit -m "chore: refresh live profile stats" && git push)
